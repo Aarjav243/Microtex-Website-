@@ -1,0 +1,6 @@
+.firecrawl/
+.claude/
+*.md
+!README.md
+arvind-hero.png
+Microtex Brochure Q.md
